@@ -88,4 +88,3 @@ Jangan mengubah `DEMO-PAID`; buat Booking baru atau duplikat sintetis agar data 
 - Arsipkan master sintetis tambahan jika UI menyediakan Archive dan record tidak lagi dipakai.
 - Jangan hapus database, PostgreSQL data, Docker volume, invoice posted, payment, credit note, atau data development.
 - Biarkan tiga record kontrol `DEMO-DRAFT`, `DEMO-DP`, dan `DEMO-PAID` utuh untuk demo berikutnya.
-salkdnaksjdaskdalsda
